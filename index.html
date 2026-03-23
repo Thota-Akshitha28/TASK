@@ -4,46 +4,134 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register Page</title>
+    <style>
+        body{
+            background-image: url("https://c4.wallpaperflare.com/wallpaper/981/204/987/simple-background-wallpaper-preview.jpg");
+            background-size: cover;
+            min-height: 100vh;
+            font-family: sans-serif;
+        }
+
+        .parent-container{
+            background-color: white;
+            width: 40%;
+            border-radius: 10px;
+            margin: 5% auto;
+            padding: 20px 10px 30px 10px;
+            text-align: center;
+        }
+
+        .form-field {
+            margin: 3% 0;
+        }
+
+        .form-field input, 
+        .form-field select, 
+        .form-field textarea {
+            padding: 10px;
+            width: 80%;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .form-field textarea {
+            resize: none;
+            height: 80px;
+        }
+
+        .form-section {
+            text-align: left;
+            margin: 10px auto;
+            width: 85%;
+        }
+
+        .form-section label {
+            margin-right: 10px;
+            font-weight: bold;
+        }
+
+        /* Plain submit button */
+        .btn-plain {
+            margin: 10px auto;
+            padding: 10px 20px;
+            width: 85%;
+            display: block;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            background-color: white;
+            color: black;
+            font-weight: bold;
+            cursor: pointer;
+            text-transform: uppercase;
+        }
+
+        .btn-plain:hover {
+            background-color: #f0f0f0;
+        }
+
+    </style>
 </head>
 <body>
-    <form action="./login.html">
-    <input type="text" placeholder="Enter name" name="name" required> <br>
-    <input type="email"placeholder="Enter email" name="email" required > <br>
-    <input type="password" placeholder="Enter password" name="password" required> 
-    <input type="confirmpassword"  placeholder="Enter confirm password" name="confirmpassword" required >
-    <div>
-        <input type="radio" id="gmale" value="male"name="gender" />
-        <label for="gmale">Male</label>
-        <input type="radio" id="gfemale" value="female"name="gender" />
-        <label for="gfemale">Female</label>
-    </div>
-    <div>
-        <option value="">Select your education</option>
-        <input type="checkbox" value="10th"/>10th <br>
-        <input type="checkbox" value="Inter"/>inter <br>
-        <input type="checkbox" value="Diploma"/>Diploma <br>
-        <input type="checkbox" value="Btech"/>Btech <br>
-    </div>
-    <div>
-        <select>
-            <option value="">Select Your City</option>
-            <option value="Hyderabad">Hyderabad</option>
-            <option value="Karimnagar">karimnagar</option>
-            <option value="vizag">Vizag</option>
-        </select>
-    </div>
-    <div>
-        <textarea placeholder="Enter address"></textarea>
-    </div>
-    <div>
-         <label for="">Profile pic</label>
-        <input type="file">
-    </div>
-     <div>
-        <label for="">Date Of Birth</label>
-        <input type="date"/>
-    </div>
-    <button>Submit</button>
+    <form class="parent-container" action="./login.html">
+        <h3>CREATE ACCOUNT</h3>
+
+        <div class="form-field">
+            <input type="text" placeholder="Enter Name" name="name" required>
+        </div>
+
+        <div class="form-field">
+            <input type="email" placeholder="Enter Email" name="email" required>
+        </div>
+
+        <div class="form-field">
+            <input type="password" placeholder="Enter Password" name="password" required>
+        </div>
+
+        <div class="form-field">
+            <input type="password" placeholder="Confirm Password" name="confirmpassword" required>
+        </div>
+
+        <div class="form-section">
+            <label>Gender:</label>
+            <input type="radio" id="gmale" value="male" name="gender">
+            <label for="gmale">Male</label>
+            <input type="radio" id="gfemale" value="female" name="gender">
+            <label for="gfemale">Female</label>
+        </div>
+
+        <div class="form-section">
+            <label>Education:</label><br>
+            <input type="checkbox" value="10th"> 10th <br>
+            <input type="checkbox" value="Inter"> Inter <br>
+            <input type="checkbox" value="Diploma"> Diploma <br>
+            <input type="checkbox" value="Btech"> Btech <br>
+        </div>
+
+        <div class="form-field">
+            <select name="city" required>
+                <option value="">Select Your City</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Karimnagar">Karimnagar</option>
+                <option value="Vizag">Vizag</option>
+            </select>
+        </div>
+
+        <div class="form-field">
+            <textarea placeholder="Enter Address" name="address" required></textarea>
+        </div>
+
+        <div class="form-field">
+            <label>Profile Pic:</label><br>
+            <input type="file" name="profilepic">
+        </div>
+
+        <div class="form-field">
+            <label>Date Of Birth:</label><br>
+            <input type="date" name="dob" required>
+        </div>
+
+        <button class="btn-plain" type="submit">Submit</button>
     </form>
 </body>
 </html>
